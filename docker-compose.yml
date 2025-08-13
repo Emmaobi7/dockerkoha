@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  koha:
+    build: .
+    container_name: koha
+    ports:
+      - "80:80"       # Public web interface
+      - "8080:8080"   # OPAC
+      - "8081:8081"   # Staff
+    restart: unless-stopped
+    tty: true
+
